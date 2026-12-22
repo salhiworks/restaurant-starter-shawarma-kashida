@@ -1,0 +1,686 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/shawarma-kashida (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+ "photos": [
+  {
+   "name": "wrap-beef",
+   "master": "generated/wrap-beef-long",
+   "ratio": "3840:780",
+   "width": 2880,
+   "widths": [
+    720,
+    1200,
+    1920,
+    2880
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long charred saj wrap lying side-on, open along its length: beef and lamb shawarma, pickled turnip, sumac onion, parsley, tahini dripping over the edge"
+  },
+  {
+   "name": "wrap-chicken",
+   "master": "generated/wrap-chicken-long",
+   "ratio": "3840:780",
+   "width": 2880,
+   "widths": [
+    720,
+    1200,
+    1920,
+    2880
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long charred saj wrap lying side-on, open along its length: chicken shawarma, fries, cucumber pickle, garlic sauce dripping over the edge"
+  },
+  {
+   "name": "wrap-falafel",
+   "master": "generated/wrap-falafel-long",
+   "ratio": "3840:780",
+   "width": 2880,
+   "widths": [
+    720,
+    1200,
+    1920,
+    2880
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long charred saj wrap lying side-on, open along its length: green-centred falafel, tomato, pickled turnip, mint, tahini dripping over the edge"
+  },
+  {
+   "name": "wrap-mixed",
+   "master": "generated/wrap-mixed-long",
+   "ratio": "3840:780",
+   "width": 2880,
+   "widths": [
+    720,
+    1200,
+    1920,
+    2880
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long charred saj wrap lying side-on, open along its length: beef and lamb in one half, chicken in the other, pickled turnip, tahini and garlic sauce"
+  },
+  {
+   "name": "layer-bread",
+   "master": "generated/layer-bread-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "An empty saj bread, folded open along its length"
+  },
+  {
+   "name": "layer-bread-wheat",
+   "master": "generated/layer-bread-wheat-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "An empty whole-wheat saj bread, folded open"
+  },
+  {
+   "name": "layer-beef",
+   "master": "generated/layer-beef-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of beef and lamb shawarma"
+  },
+  {
+   "name": "layer-beef-double",
+   "master": "generated/layer-beef-double-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of beef and lamb shawarma"
+  },
+  {
+   "name": "layer-chicken",
+   "master": "generated/layer-chicken-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of chicken shawarma"
+  },
+  {
+   "name": "layer-chicken-double",
+   "master": "generated/layer-chicken-double-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of chicken shawarma"
+  },
+  {
+   "name": "layer-falafel",
+   "master": "generated/layer-falafel-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of falafel"
+  },
+  {
+   "name": "layer-falafel-double",
+   "master": "generated/layer-falafel-double-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of falafel"
+  },
+  {
+   "name": "layer-tahini",
+   "master": "generated/layer-tahini-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of tahini"
+  },
+  {
+   "name": "layer-garlic",
+   "master": "generated/layer-garlic-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of garlic sauce"
+  },
+  {
+   "name": "layer-chili",
+   "master": "generated/layer-chili-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of chili sauce"
+  },
+  {
+   "name": "layer-turnip",
+   "master": "generated/layer-turnip-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of pickled turnip"
+  },
+  {
+   "name": "layer-cucumber",
+   "master": "generated/layer-cucumber-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of cucumber pickles"
+  },
+  {
+   "name": "layer-peppers",
+   "master": "generated/layer-peppers-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of pickled peppers"
+  },
+  {
+   "name": "layer-fries",
+   "master": "generated/layer-fries-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of fries"
+  },
+  {
+   "name": "layer-parsley",
+   "master": "generated/layer-parsley-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of parsley and sumac onion"
+  },
+  {
+   "name": "layer-tomato",
+   "master": "generated/layer-tomato-cut",
+   "ratio": "3840:780",
+   "width": 1920,
+   "widths": [
+    720,
+    1200,
+    1920
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A line of tomato"
+  },
+  {
+   "name": "plate-beef",
+   "master": "generated/plate-beef-dish",
+   "ratio": "2661:867",
+   "width": 2400,
+   "widths": [
+    640,
+    1100,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long white platter of beef and lamb shawarma with tahini, vermicelli rice, pickled turnip, grilled tomato and charred bread"
+  },
+  {
+   "name": "plate-chicken",
+   "master": "generated/plate-chicken-dish",
+   "ratio": "2652:843",
+   "width": 2400,
+   "widths": [
+    640,
+    1100,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long white platter of chicken shawarma with charred bread, garlic sauce, fries and cucumber pickles"
+  },
+  {
+   "name": "plate-falafel",
+   "master": "generated/plate-falafel-dish",
+   "ratio": "2663:847",
+   "width": 2400,
+   "widths": [
+    640,
+    1100,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long white platter of falafel with hummus, tahini, tomato and cucumber salad, pickled turnip and bread"
+  },
+  {
+   "name": "plate-mixed",
+   "master": "generated/plate-mixed-dish",
+   "ratio": "2662:872",
+   "width": 2400,
+   "widths": [
+    640,
+    1100,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A long white platter with beef and lamb shawarma beside chicken shawarma, garlic sauce, rice, pickles and bread"
+  },
+  {
+   "name": "plate-arabi",
+   "master": "generated/plate-arabi-dish",
+   "ratio": "2653:680",
+   "width": 2400,
+   "widths": [
+    640,
+    1100,
+    1800
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A chicken wrap cut into nine rounds standing in a row on a long platter, with fries, pickled turnip and garlic sauce"
+  },
+  {
+   "name": "platter",
+   "master": "generated/platter-dish",
+   "ratio": "3789:944",
+   "width": 2400,
+   "widths": [
+    720,
+    1200,
+    1920,
+    2400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A very long tray with beef and lamb, chicken, falafel, hummus, garlic sauce, tahini, rice, pickles, fries and a stack of bread"
+  },
+  {
+   "name": "hummus",
+   "master": "generated/hummus-dish",
+   "ratio": "1083:797",
+   "width": 1083,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bowl of hummus with olive oil, chickpeas and paprika"
+  },
+  {
+   "name": "hummus-beef",
+   "master": "generated/hummus-beef-dish",
+   "ratio": "1112:812",
+   "width": 1112,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bowl of hummus topped with shaved beef and lamb and pine nuts"
+  },
+  {
+   "name": "potatoes",
+   "master": "generated/potatoes-dish",
+   "ratio": "1138:768",
+   "width": 1138,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bowl of crisp fried potato cubes with garlic, cilantro and chili"
+  },
+  {
+   "name": "falafel-six",
+   "master": "generated/falafel-six-dish",
+   "ratio": "1151:736",
+   "width": 1151,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "Six sesame-crusted falafel, one broken open and green inside, with tahini"
+  },
+  {
+   "name": "soup",
+   "master": "generated/soup-dish",
+   "ratio": "1108:885",
+   "width": 1108,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bowl of yellow lentil soup with fried bread, cumin and lemon"
+  },
+  {
+   "name": "pickles",
+   "master": "generated/pickles-dish",
+   "ratio": "1227:717",
+   "width": 1227,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A dish of pickled turnip, cucumbers, peppers and olives"
+  },
+  {
+   "name": "fattoush",
+   "master": "generated/fattoush-dish",
+   "ratio": "1212:847",
+   "width": 1212,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bowl of fattoush with fried bread, radish, tomato and sumac"
+  },
+  {
+   "name": "tabbouleh",
+   "master": "generated/tabbouleh-dish",
+   "ratio": "1221:745",
+   "width": 1221,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A bowl of tabbouleh, mostly parsley, with tomato, bulgur and mint"
+  },
+  {
+   "name": "knafeh",
+   "master": "generated/knafeh-dish",
+   "ratio": "1196:764",
+   "width": 1196,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A square of knafeh with melted cheese and pistachio"
+  },
+  {
+   "name": "baklava",
+   "master": "generated/baklava-dish",
+   "ratio": "1193:835",
+   "width": 1193,
+   "widths": [
+    420,
+    720,
+    1080
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A stack of baklava filled with pistachio"
+  },
+  {
+   "name": "tub-garlic",
+   "master": "generated/tub-garlic-dish",
+   "ratio": "763:741",
+   "width": 763,
+   "widths": [
+    420,
+    720
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "An open tub of white garlic sauce"
+  },
+  {
+   "name": "tub-tahini",
+   "master": "generated/tub-tahini-dish",
+   "ratio": "750:669",
+   "width": 750,
+   "widths": [
+    420,
+    720
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "An open tub of tahini sauce"
+  },
+  {
+   "name": "tub-chili",
+   "master": "generated/tub-chili-dish",
+   "ratio": "761:672",
+   "width": 761,
+   "widths": [
+    420,
+    720
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "An open tub of red chili sauce"
+  },
+  {
+   "name": "ayran",
+   "master": "generated/ayran-dish",
+   "ratio": "580:993",
+   "width": 580,
+   "widths": [
+    420
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A hammered steel tumbler of ayran with foam and dried mint"
+  },
+  {
+   "name": "lemonade",
+   "master": "generated/lemonade-dish",
+   "ratio": "618:1100",
+   "width": 618,
+   "widths": [
+    420
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A tall glass of green frozen mint lemonade"
+  },
+  {
+   "name": "tea",
+   "master": "generated/tea-dish",
+   "ratio": "601:642",
+   "width": 601,
+   "widths": [
+    420
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0,
+   "alt": "A small glass of black tea with mint"
+  },
+  {
+   "name": "spits",
+   "master": "generated/spits",
+   "ratio": "3:2",
+   "width": 2880,
+   "widths": [
+    800,
+    1440,
+    2160,
+    2880
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "Two shawarma spits, one of beef and lamb and one of chicken, in front of glowing burners"
+  },
+  {
+   "name": "street",
+   "master": "generated/street",
+   "ratio": "3:2",
+   "width": 2880,
+   "widths": [
+    800,
+    1440,
+    2160,
+    2880
+   ],
+   "avif": true,
+   "position": "centre",
+   "alt": "A low brick shop at night, one long lit window with two spits behind it, light lying across the wet street"
+  },
+  {
+   "name": "share",
+   "master": "generated/share",
+   "ratio": "1200:630",
+   "width": 1200,
+   "widths": [
+    600
+   ],
+   "alt": "The Arabic word for shawarma, its last join drawn long, over a wrap of beef and lamb"
+  }
+ ]
+}

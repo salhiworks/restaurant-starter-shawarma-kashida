@@ -1,0 +1,228 @@
+{
+  "photos/wrap-beef.png": [
+    720,
+    1200,
+    1920,
+    2880
+  ],
+  "photos/wrap-chicken.png": [
+    720,
+    1200,
+    1920,
+    2880
+  ],
+  "photos/wrap-falafel.png": [
+    720,
+    1200,
+    1920,
+    2880
+  ],
+  "photos/wrap-mixed.png": [
+    720,
+    1200,
+    1920,
+    2880
+  ],
+  "photos/layer-bread.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-bread-wheat.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-beef.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-beef-double.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-chicken.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-chicken-double.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-falafel.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-falafel-double.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-tahini.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-garlic.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-chili.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-turnip.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-cucumber.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-peppers.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-fries.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-parsley.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/layer-tomato.png": [
+    720,
+    1200,
+    1920
+  ],
+  "photos/plate-beef.png": [
+    640,
+    1100,
+    1800
+  ],
+  "photos/plate-chicken.png": [
+    640,
+    1100,
+    1800
+  ],
+  "photos/plate-falafel.png": [
+    640,
+    1100,
+    1800
+  ],
+  "photos/plate-mixed.png": [
+    640,
+    1100,
+    1800
+  ],
+  "photos/plate-arabi.png": [
+    640,
+    1100,
+    1800
+  ],
+  "photos/platter.png": [
+    720,
+    1200,
+    1920,
+    2400
+  ],
+  "photos/hummus.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/hummus-beef.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/potatoes.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/falafel-six.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/soup.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/pickles.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/fattoush.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/tabbouleh.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/knafeh.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/baklava.png": [
+    420,
+    720,
+    1080
+  ],
+  "photos/tub-garlic.png": [
+    420,
+    720
+  ],
+  "photos/tub-tahini.png": [
+    420,
+    720
+  ],
+  "photos/tub-chili.png": [
+    420,
+    720
+  ],
+  "photos/ayran.png": [
+    420
+  ],
+  "photos/lemonade.png": [
+    420
+  ],
+  "photos/tea.png": [
+    420
+  ],
+  "photos/spits.jpg": [
+    800,
+    1440,
+    2160,
+    2880
+  ],
+  "photos/street.jpg": [
+    800,
+    1440,
+    2160,
+    2880
+  ],
+  "photos/share.jpg": [
+    600
+  ]
+}

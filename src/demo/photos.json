@@ -1,0 +1,31 @@
+{
+  "items": {
+    "Beef and lamb": "photos/wrap-beef.png",
+    "Chicken": "photos/wrap-chicken.png",
+    "Falafel": "photos/wrap-falafel.png",
+    "Half and half": "photos/wrap-mixed.png",
+    "Build your own": "photos/layer-bread.png",
+    "Beef and lamb plate": "photos/plate-beef.png",
+    "Chicken plate": "photos/plate-chicken.png",
+    "Mixed plate": "photos/plate-mixed.png",
+    "Falafel plate": "photos/plate-falafel.png",
+    "Chicken arabi": "photos/plate-arabi.png",
+    "The long tray": "photos/platter.png",
+    "Hummus": "photos/hummus.png",
+    "Hummus with beef and lamb": "photos/hummus-beef.png",
+    "Garlic potatoes": "photos/potatoes.png",
+    "Six falafel": "photos/falafel-six.png",
+    "Lentil soup": "photos/soup.png",
+    "Pickles": "photos/pickles.png",
+    "Fattoush": "photos/fattoush.png",
+    "Tabbouleh": "photos/tabbouleh.png",
+    "Garlic sauce": "photos/tub-garlic.png",
+    "Tahini": "photos/tub-tahini.png",
+    "Chili": "photos/tub-chili.png",
+    "Knafeh": "photos/knafeh.png",
+    "Baklava": "photos/baklava.png",
+    "Ayran": "photos/ayran.png",
+    "Mint lemonade": "photos/lemonade.png",
+    "Mint tea": "photos/tea.png"
+  }
+}

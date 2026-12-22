@@ -1,0 +1,1704 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Detroit",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 20,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 17,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "463713b4-95b6-4629-ac3a-f80ac1e06e1f",
+        "name": "Wraps",
+        "items": [
+          {
+            "id": "e2c31154-e83a-4c85-9b5b-1be5cd581ed1",
+            "name": "Beef and lamb",
+            "image": "photos/wrap-beef.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "32eb75ee-a6fb-47de-bbe2-99528cd6f52f",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21",
+              "b771869e-43e6-46dc-8a1e-da0e4c79fe43",
+              "55bca9bd-e9e8-4d55-b0ed-540ff03155d6"
+            ],
+            "variants": [
+              {
+                "id": "38309ec8-d90f-4e60-b148-1a0a7cb150d1",
+                "name": "Short",
+                "price": 1200,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "9f4520ea-b7d0-4469-b8a6-a853a411bc35",
+                "name": "Long",
+                "price": 1700,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.196Z",
+            "categoryId": "463713b4-95b6-4629-ac3a-f80ac1e06e1f",
+            "description": "Shaved thin off the spit, crisp at the edges. Tahini, pickled turnip, sumac onion.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1f3381ce-9996-4f3d-a79e-8089dfea4219",
+            "name": "Chicken",
+            "image": "photos/wrap-chicken.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "32eb75ee-a6fb-47de-bbe2-99528cd6f52f",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21",
+              "b771869e-43e6-46dc-8a1e-da0e4c79fe43",
+              "55bca9bd-e9e8-4d55-b0ed-540ff03155d6"
+            ],
+            "variants": [
+              {
+                "id": "48c3bb3e-626c-48b9-8124-b050ec6d5168",
+                "name": "Short",
+                "price": 1100,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "fb8b76ea-0a66-4bbc-b2a9-4acaa6253a83",
+                "name": "Long",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.213Z",
+            "categoryId": "463713b4-95b6-4629-ac3a-f80ac1e06e1f",
+            "description": "Thigh, turmeric, lemon. Garlic sauce, cucumber pickle, fries inside.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "942d93d6-072c-4522-bd37-bd9d0d92a218",
+            "name": "Falafel",
+            "image": "photos/wrap-falafel.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "32eb75ee-a6fb-47de-bbe2-99528cd6f52f",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21",
+              "b771869e-43e6-46dc-8a1e-da0e4c79fe43",
+              "55bca9bd-e9e8-4d55-b0ed-540ff03155d6"
+            ],
+            "variants": [
+              {
+                "id": "006c4052-f1c2-41af-ad85-a2287cbbebb7",
+                "name": "Short",
+                "price": 950,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "75313ec7-d5b2-4878-8070-2aa0b64d7766",
+                "name": "Long",
+                "price": 1350,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.220Z",
+            "categoryId": "463713b4-95b6-4629-ac3a-f80ac1e06e1f",
+            "description": "Fried when you order, green in the middle. Tahini, tomato, pickled turnip.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "af43cd78-e294-49be-aa9c-bb2b79024ee2",
+            "name": "Half and half",
+            "image": "photos/wrap-mixed.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "32eb75ee-a6fb-47de-bbe2-99528cd6f52f",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21",
+              "b771869e-43e6-46dc-8a1e-da0e4c79fe43",
+              "55bca9bd-e9e8-4d55-b0ed-540ff03155d6"
+            ],
+            "variants": [
+              {
+                "id": "c51b1093-59f8-437a-ad34-a62320a21026",
+                "name": "Short",
+                "price": 1250,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "25bdc5c2-7326-46cd-82d7-a804c24ba8ff",
+                "name": "Long",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.229Z",
+            "categoryId": "463713b4-95b6-4629-ac3a-f80ac1e06e1f",
+            "description": "Beef and lamb at one end, chicken at the other. Start where you like.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4484dbb8-67de-4824-b5df-b09fcc2f4190",
+            "name": "Build your own",
+            "image": "photos/layer-bread.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "32eb75ee-a6fb-47de-bbe2-99528cd6f52f",
+              "8661e2f1-6538-4a69-8bfd-f802c14fd7a8",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21",
+              "b771869e-43e6-46dc-8a1e-da0e4c79fe43",
+              "55bca9bd-e9e8-4d55-b0ed-540ff03155d6"
+            ],
+            "variants": [
+              {
+                "id": "19d747a7-d409-412a-8f68-ccbc832c24b4",
+                "name": "Short",
+                "price": 1050,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "6fc9201c-854c-4dff-8c81-ee956af23017",
+                "name": "Long",
+                "price": 1500,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.234Z",
+            "categoryId": "463713b4-95b6-4629-ac3a-f80ac1e06e1f",
+            "description": "Start with the bread. Stop when it still closes.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:00.167Z",
+        "description": "Shaved when you order. Rolled in saj, pressed on the grill."
+      },
+      {
+        "id": "2af62448-f202-4387-8403-7d89becb1fb7",
+        "name": "Plates",
+        "items": [
+          {
+            "id": "b0a5101a-a9a0-496b-9e47-40c0ac8c28c1",
+            "name": "Beef and lamb plate",
+            "image": "photos/plate-beef.png",
+            "price": 1900,
+            "visible": true,
+            "groupIds": [
+              "cc6b16e0-23fd-4414-9542-ec9d531cdaa5",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.241Z",
+            "categoryId": "2af62448-f202-4387-8403-7d89becb1fb7",
+            "description": "A heap of it, with grilled tomato, pickles, sumac onion and bread.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "dc62421d-0be5-4a07-bb54-240dfce6831c",
+            "name": "Chicken plate",
+            "image": "photos/plate-chicken.png",
+            "price": 1750,
+            "visible": true,
+            "groupIds": [
+              "cc6b16e0-23fd-4414-9542-ec9d531cdaa5",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.246Z",
+            "categoryId": "2af62448-f202-4387-8403-7d89becb1fb7",
+            "description": "A heap of it, with garlic sauce, cucumber pickles and bread.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7a309a57-fe0b-4ada-8cd7-319779105818",
+            "name": "Mixed plate",
+            "image": "photos/plate-mixed.png",
+            "price": 2000,
+            "visible": true,
+            "groupIds": [
+              "cc6b16e0-23fd-4414-9542-ec9d531cdaa5",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.250Z",
+            "categoryId": "2af62448-f202-4387-8403-7d89becb1fb7",
+            "description": "Both spits, side by side. Hot peppers, turnip, bread.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "392a8f43-1962-4cd3-bbb9-d332626b333c",
+            "name": "Falafel plate",
+            "image": "photos/plate-falafel.png",
+            "price": 1550,
+            "visible": true,
+            "groupIds": [
+              "cc6b16e0-23fd-4414-9542-ec9d531cdaa5",
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.255Z",
+            "categoryId": "2af62448-f202-4387-8403-7d89becb1fb7",
+            "description": "Seven falafel, hummus, chopped salad, turnip and bread.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8ad1a435-923e-4cdf-a361-9dd350f513d8",
+            "name": "Chicken arabi",
+            "image": "photos/plate-arabi.png",
+            "price": 1650,
+            "visible": true,
+            "groupIds": [
+              "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.259Z",
+            "categoryId": "2af62448-f202-4387-8403-7d89becb1fb7",
+            "description": "The chicken wrap, pressed and cut in nine. Fries, turnip, garlic sauce to dip.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:00.172Z",
+        "description": "The same meat, a fork, and bread on the side."
+      },
+      {
+        "id": "a4ce8226-93a8-40f5-81a7-806bd96f66e9",
+        "name": "For the table",
+        "items": [
+          {
+            "id": "3d625a32-9838-41db-b1ad-dd2ba97bb523",
+            "name": "The long tray",
+            "image": "photos/platter.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "3bde5021-ce5a-4229-b838-dcdfb94c1cfb",
+                "name": "For three",
+                "price": 5400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "99528706-41c9-474d-b59b-414bb8f11a53",
+                "name": "For six",
+                "price": 9800,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.264Z",
+            "categoryId": "a4ce8226-93a8-40f5-81a7-806bd96f66e9",
+            "description": "Beef and lamb, chicken, falafel, hummus, rice, fries, three pickles, two sauces and a stack of bread.",
+            "dietaryTags": [],
+            "maxQuantity": 4,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:00.176Z",
+        "description": "One tray. Clear some room."
+      },
+      {
+        "id": "2098f081-3801-402d-82d8-8d09b1550786",
+        "name": "Mezze",
+        "items": [
+          {
+            "id": "973daec3-6520-498f-ad98-4c33d4669099",
+            "name": "Hummus",
+            "image": "photos/hummus.png",
+            "price": 800,
+            "visible": true,
+            "groupIds": [
+              "2297d744-ed2a-46fa-8ae9-e0a79bee3321"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.270Z",
+            "categoryId": "2098f081-3801-402d-82d8-8d09b1550786",
+            "description": "Smooth, lemony, a pool of olive oil.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e361b618-8355-434c-944e-e4a719be88a8",
+            "name": "Hummus with beef and lamb",
+            "image": "photos/hummus-beef.png",
+            "price": 1450,
+            "visible": true,
+            "groupIds": [
+              "2297d744-ed2a-46fa-8ae9-e0a79bee3321"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.275Z",
+            "categoryId": "2098f081-3801-402d-82d8-8d09b1550786",
+            "description": "Hot off the spit onto cold hummus, with pine nuts.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "86c77370-1beb-4afe-b372-a4010b6c4b3a",
+            "name": "Garlic potatoes",
+            "image": "photos/potatoes.png",
+            "price": 850,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.280Z",
+            "categoryId": "2098f081-3801-402d-82d8-8d09b1550786",
+            "description": "Fried twice, then tossed with garlic, cilantro, chili and lemon.",
+            "dietaryTags": [
+              "vegan",
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "97fdb5a1-63ba-4af9-b2d2-21cd269e5cd0",
+            "name": "Six falafel",
+            "image": "photos/falafel-six.png",
+            "price": 750,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.285Z",
+            "categoryId": "2098f081-3801-402d-82d8-8d09b1550786",
+            "description": "With tahini. They go fast.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a3b73a25-ba2a-4848-86c2-4d673589857e",
+            "name": "Lentil soup",
+            "image": "photos/soup.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "14f0faf2-dabc-42e0-bfea-7ca3ea76d565",
+                "name": "Cup",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "fbd7bbce-3d84-416d-94af-927fcc5859e6",
+                "name": "Bowl",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.290Z",
+            "categoryId": "2098f081-3801-402d-82d8-8d09b1550786",
+            "description": "Yellow, smooth, cumin and lemon. Fried bread on top.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "47d9a469-8b43-4fe2-9ee2-07314b981b26",
+            "name": "Pickles",
+            "image": "photos/pickles.png",
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.295Z",
+            "categoryId": "2098f081-3801-402d-82d8-8d09b1550786",
+            "description": "Turnip, cucumber, hot peppers, olives.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:00.179Z",
+        "description": "Small, but not very."
+      },
+      {
+        "id": "e31c52a6-c5d4-4360-a76d-f3ec892b8f4e",
+        "name": "Salads",
+        "items": [
+          {
+            "id": "fd794d4d-10ee-468f-83ec-ca5ba2526243",
+            "name": "Fattoush",
+            "image": "photos/fattoush.png",
+            "price": 1100,
+            "visible": true,
+            "groupIds": [
+              "a984f0c4-6e10-486c-9a9c-62e66ffa98d4"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.299Z",
+            "categoryId": "e31c52a6-c5d4-4360-a76d-f3ec892b8f4e",
+            "description": "Romaine, radish, tomato, a lot of sumac, fried bread that cracks.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e468cb0a-6d9c-4fb5-90c4-3f1821be19f5",
+            "name": "Tabbouleh",
+            "image": "photos/tabbouleh.png",
+            "price": 950,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T17:11:00.379Z",
+            "categoryId": "e31c52a6-c5d4-4360-a76d-f3ec892b8f4e",
+            "description": "Parsley first. Bulgur second, and not much.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:00.182Z",
+        "description": ""
+      },
+      {
+        "id": "91734c2c-9101-4565-80fe-67a0f7e61415",
+        "name": "Sauce by the tub",
+        "items": [
+          {
+            "id": "d6d74978-94d6-4c30-9887-c8d9f06b0eb2",
+            "name": "Garlic sauce",
+            "image": "photos/tub-garlic.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "e17ae81e-55e3-4677-a6df-783c600cf4ef",
+                "name": "Half pint",
+                "price": 600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "067f7bb6-60fc-4a76-bf24-7978e0c57fb2",
+                "name": "Pint",
+                "price": 1000,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.308Z",
+            "categoryId": "91734c2c-9101-4565-80fe-67a0f7e61415",
+            "description": "Garlic, oil, lemon, salt, whipped white. No egg, no milk.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": false
+          },
+          {
+            "id": "72885994-267f-41fa-ae65-5426bcbbc8da",
+            "name": "Tahini",
+            "image": "photos/tub-tahini.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "3805f97a-e613-427d-9666-bc9d09425f82",
+                "name": "Half pint",
+                "price": 600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "edc89739-a3c0-4444-a195-b0794759c374",
+                "name": "Pint",
+                "price": 1000,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.313Z",
+            "categoryId": "91734c2c-9101-4565-80fe-67a0f7e61415",
+            "description": "Sesame, lemon, cold water.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": false
+          },
+          {
+            "id": "935ed9c2-ef76-4155-8162-d003690634c7",
+            "name": "Chili",
+            "image": "photos/tub-chili.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "353073c7-3721-4c9e-b349-3d8952be4d7e",
+                "name": "Half pint",
+                "price": 550,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "4b0641b5-65bf-411a-8e12-a4ad3f6413e6",
+                "name": "Pint",
+                "price": 900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.318Z",
+            "categoryId": "91734c2c-9101-4565-80fe-67a0f7e61415",
+            "description": "Red chili, salt, time.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": false
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:00.186Z",
+        "description": "For the fridge door."
+      },
+      {
+        "id": "d05da638-e82e-4020-ba9f-b0550931d096",
+        "name": "Sweets",
+        "items": [
+          {
+            "id": "e7005933-4ded-4273-9c12-d90ba99969df",
+            "name": "Knafeh",
+            "image": "photos/knafeh.png",
+            "price": 900,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.323Z",
+            "categoryId": "d05da638-e82e-4020-ba9f-b0550931d096",
+            "description": "Hot cheese under a crisp orange crust, syrup, pistachio.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "78d4d711-203d-4af5-9f6d-eccc4fc9b37a",
+            "name": "Baklava",
+            "image": "photos/baklava.png",
+            "price": 750,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.327Z",
+            "categoryId": "d05da638-e82e-4020-ba9f-b0550931d096",
+            "description": "Four pieces, pistachio.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:00.189Z",
+        "description": ""
+      },
+      {
+        "id": "7235e2b9-5c4b-449e-a3f9-6f14c459ab7d",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "7c386070-e146-4a51-87cc-a6a0e091fe01",
+            "name": "Ayran",
+            "image": "photos/ayran.png",
+            "price": 400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.332Z",
+            "categoryId": "7235e2b9-5c4b-449e-a3f9-6f14c459ab7d",
+            "description": "Cold yogurt, water, salt, foam.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "56e9ab17-0e06-45dc-b27a-2ee19c25bfbb",
+            "name": "Mint lemonade",
+            "image": "photos/lemonade.png",
+            "price": 600,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.337Z",
+            "categoryId": "7235e2b9-5c4b-449e-a3f9-6f14c459ab7d",
+            "description": "Frozen, green, sharp.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c5285132-5a89-4a93-9491-d7ad43b36ad6",
+            "name": "Mint tea",
+            "image": "photos/tea.png",
+            "price": 300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.341Z",
+            "categoryId": "7235e2b9-5c4b-449e-a3f9-6f14c459ab7d",
+            "description": "Black, sweet if you ask.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b3c1b6c5-d88e-4c3f-b9a7-1474b2983904",
+            "name": "Cola",
+            "image": null,
+            "price": 250,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.345Z",
+            "categoryId": "7235e2b9-5c4b-449e-a3f9-6f14c459ab7d",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "da7e295a-77b2-4ff4-a782-fbae53b5c2c3",
+            "name": "Sparkling water",
+            "image": null,
+            "price": 250,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:00.349Z",
+            "categoryId": "7235e2b9-5c4b-449e-a3f9-6f14c459ab7d",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:00.192Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 15,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 9,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 1,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-23T05:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "32eb75ee-a6fb-47de-bbe2-99528cd6f52f",
+        "max": 1,
+        "min": 1,
+        "name": "Bread",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "287d3658-289f-4c12-8342-1cbdf5cb6cbf",
+            "name": "Saj",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8c30675e-2cb4-41ec-974f-ea74d8c2ee12",
+            "name": "Whole-wheat saj",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.124Z",
+        "description": ""
+      },
+      {
+        "id": "55bca9bd-e9e8-4d55-b0ed-540ff03155d6",
+        "max": 4,
+        "min": 0,
+        "name": "Extras",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "4e49e75f-9a65-40cd-b70f-0785ddec7b7a",
+            "name": "Parsley and sumac onion",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4e6681bf-a678-4d94-bd12-7ff6a4c6a1b9",
+            "name": "Tomato",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "fcd6583d-8520-42a4-a7f6-2561886528f7",
+            "name": "Fries inside",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "bea55dd8-fefe-424b-9861-78ab450f1fd9",
+            "name": "Twice the filling",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 500,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.149Z",
+        "description": "Up to four."
+      },
+      {
+        "id": "8661e2f1-6538-4a69-8bfd-f802c14fd7a8",
+        "max": 1,
+        "min": 1,
+        "name": "Filling",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "e768a664-799d-4759-8f2c-8c577d9f63d3",
+            "name": "Beef and lamb",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "591246ac-e36f-4eeb-b7bf-66428fb97744",
+            "name": "Chicken",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ac355970-ac9f-4c6e-80da-fba3866521f0",
+            "name": "Falafel",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0026b73d-267d-4171-989b-fe422edb4f0a",
+            "name": "Half beef, half chicken",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.134Z",
+        "description": ""
+      },
+      {
+        "id": "a984f0c4-6e10-486c-9a9c-62e66ffa98d4",
+        "max": 1,
+        "min": 0,
+        "name": "On top",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "e125e2d9-99e7-4d2c-b6fa-81781802343b",
+            "name": "Chicken",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 500,
+            "availableAgainAt": null
+          },
+          {
+            "id": "689f3175-a871-45bb-b0bc-00050088f418",
+            "name": "Two falafel",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.163Z",
+        "description": "One, or none."
+      },
+      {
+        "id": "b771869e-43e6-46dc-8a1e-da0e4c79fe43",
+        "max": 3,
+        "min": 0,
+        "name": "Pickles",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "f03b93bc-5d7d-4436-96e9-6b84ec4da8ca",
+            "name": "Pickled turnip",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "aae655c6-435e-4842-91ff-bb1dea2850bf",
+            "name": "Cucumber",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1cbceec9-6246-46c0-bd07-7c889ffbb96f",
+            "name": "Hot peppers",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.145Z",
+        "description": "Any, or none."
+      },
+      {
+        "id": "be162f3b-1dbd-48e6-ac92-d9cc1b00cc21",
+        "max": 3,
+        "min": 0,
+        "name": "Sauce",
+        "usedBy": 10,
+        "options": [
+          {
+            "id": "5427bbeb-5274-45bc-9246-7619ca81e803",
+            "name": "Tahini",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "046dd1a5-6e3b-4f81-8f7b-f1c4fb28843e",
+            "name": "Garlic sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c117a8b3-8cd5-461f-a7a0-f399333f4963",
+            "name": "Chili",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.139Z",
+        "description": "Any, or none."
+      },
+      {
+        "id": "cc6b16e0-23fd-4414-9542-ec9d531cdaa5",
+        "max": 1,
+        "min": 1,
+        "name": "Side",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "c1933f54-6117-40a0-9e8e-2f616028ac15",
+            "name": "Vermicelli rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2201c23c-349d-415d-a832-97ab2bd4ad77",
+            "name": "Fries",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "54c68c4a-cce9-436f-8c65-74af6310d58a",
+            "name": "Chopped salad",
+            "available": false,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.154Z",
+        "description": ""
+      },
+      {
+        "id": "2297d744-ed2a-46fa-8ae9-e0a79bee3321",
+        "max": 2,
+        "min": 0,
+        "name": "With it",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "1708910c-ee41-4021-ae63-84a62c5b6750",
+            "name": "Warm saj",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "34cfc36f-295f-45f5-a212-636f91d56eb3",
+            "name": "Cut vegetables",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.159Z",
+        "description": "Up to two."
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Kashida",
+    "phone": "+13135550163",
+    "email": "hello@kashida.example",
+    "addressLine1": "2190 Halfmoon Avenue",
+    "addressLine2": null,
+    "locality": "Dearborn",
+    "region": "MI",
+    "postcode": "48126",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Detroit",
+    "taxMode": "exclusive",
+    "taxRatePpm": 60000,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 15,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 35,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "16:00",
+          "closes": "02:00",
+          "weekday": 2
+        },
+        {
+          "opens": "16:00",
+          "closes": "02:00",
+          "weekday": 3
+        },
+        {
+          "opens": "16:00",
+          "closes": "03:00",
+          "weekday": 4
+        },
+        {
+          "opens": "16:00",
+          "closes": "04:00",
+          "weekday": 5
+        },
+        {
+          "opens": "13:00",
+          "closes": "04:00",
+          "weekday": 6
+        },
+        {
+          "opens": "13:00",
+          "closes": "01:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "b742a8e7-689f-42e9-b2c8-b6be56bd03a5",
+        "fee": 299,
+        "name": "Around the corner",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 5000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T17:11:00.086Z"
+      },
+      {
+        "id": "41724c08-2666-4bd0-b7ad-cca16cdaca5e",
+        "fee": 399,
+        "name": "West Dearborn",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "48124"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.093Z"
+      },
+      {
+        "id": "87827533-8e24-451a-8d4a-a6753f70bf36",
+        "fee": 499,
+        "name": "South End",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "48120"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.101Z"
+      },
+      {
+        "id": "6a0542b4-c6c7-4f6a-8acc-7b4b6057d624",
+        "fee": 649,
+        "name": "Dearborn Heights",
+        "active": false,
+        "minimum": 3500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "48127"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:00.109Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}
